@@ -9,5 +9,5 @@ The devices have Android 4.4.2 OS with completely open source tools which allows
 
 Infinity IoT welcomes both senior Android developers, as well as users with zero programming skills.
 
-This wiki includes all the information you need for using the Infinity Watch and Infinity IoT to all of your projects. just select an item from the menu
+**This wiki includes all the information you need for using the Infinity Watch and Infinity IoT to all of your projects. just select an item from the menu**
 
